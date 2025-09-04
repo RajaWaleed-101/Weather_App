@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="search-box">
+            <input type="text" placeholder="Enter city name" id="city-input">
+            <button id="search-btn"><i class="fas fa-search"></i></button>
+        </div>
+        <div class="weather-body">
+            <div class="location-details">
+                <div class="city" id="city">City Name</div>
+                <div class="country" id="country">Country</div>
+            </div>
+            <div class="weather-status">
+                <div class="weather-icon" id="weather-icon">
+                    <i class="fas fa-cloud"></i>
+                </div>
+                <div class="temperature" id="temperature">-- °C</div>
+                <div class="description" id="description">Weather Condition</div>
+            </div>
+            <div class="weather-details">
+                <div class="humidity">
+                    <i class="fas fa-water"></i>
+                    <div class="text">
+                        <span id="humidity">--</span>
+                        <p>Humidity</p>
+                    </div>
+                </div>
+                <div class="wind">
+                    <i class="fas fa-wind"></i>
+                    <div class="text">
+                        <span id="wind-speed">--</span>
+                        <p>Wind Speed</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="error-container" id="error-container">
+            <div class="error-message">
+                <i class="fas fa-exclamation-circle"></i>
+                <p>City not found. Please check the city name and try again.</p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
